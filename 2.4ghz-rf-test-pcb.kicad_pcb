@@ -12437,7 +12437,7 @@
 		(descr "Hirose U.FL Coaxial https://www.hirose.com/product/en/products/U.FL/U.FL-R-SMT-1%2810%29/")
 		(tags "Hirose U.FL Coaxial")
 		(property "Reference" "J2"
-			(at -2.5 2.6 180)
+			(at -2.75 2.6 180)
 			(layer "F.SilkS")
 			(uuid "6bf55135-25af-4530-97d1-18af3ca5d1d2")
 			(effects
@@ -20064,7 +20064,7 @@
 		)
 	)
 	(gr_text "2450AT18D0100001E"
-		(at 130.5 113.75 90)
+		(at 130.5 113.25 90)
 		(layer "F.SilkS")
 		(uuid "2513aaea-5e02-465f-8dde-f72e83490198")
 		(effects
@@ -20077,7 +20077,7 @@
 		)
 	)
 	(gr_text "50Ω 10cm microstrip"
-		(at 145 75 0)
+		(at 145 76 0)
 		(layer "F.SilkS")
 		(uuid "4ada5bdf-3ed2-40ba-a5db-828de7f775a3")
 		(effects
@@ -20101,7 +20101,7 @@
 		)
 	)
 	(gr_text "GND plane on bottom"
-		(at 147 87.475 0)
+		(at 146 87.25 0)
 		(layer "F.SilkS")
 		(uuid "833baf94-00ce-415e-b722-c5dfce9eca6f")
 		(effects
@@ -20114,7 +20114,7 @@
 		)
 	)
 	(gr_text "GND plane on bottom"
-		(at 145.975 71.475 0)
+		(at 145.975 69.75 0)
 		(layer "F.SilkS")
 		(uuid "864ae272-319f-4e47-b91e-ab945da3b0ee")
 		(effects
@@ -20127,7 +20127,7 @@
 		)
 	)
 	(gr_text "50Ω 50mm microstrip"
-		(at 145 67 0)
+		(at 144.5 68 0)
 		(layer "F.SilkS")
 		(uuid "9e7b1cae-2d82-4faf-9d05-0b332fee731b")
 		(effects
@@ -20175,7 +20175,7 @@
 		)
 	)
 	(gr_text "50Ω 50mm microstrip"
-		(at 144.975 91.475 0)
+		(at 144.75 92 0)
 		(layer "F.SilkS")
 		(uuid "ac80d7a9-df17-41e9-86c3-74d76f3255aa")
 		(effects
@@ -20187,7 +20187,7 @@
 		)
 	)
 	(gr_text "50Ω 50mm coplanar wave guide"
-		(at 145 83.475 0)
+		(at 141.25 82.5 0)
 		(layer "F.SilkS")
 		(uuid "aef36703-4e8c-4ac2-a473-a8d271946c9c")
 		(effects
@@ -20211,7 +20211,7 @@
 		)
 	)
 	(gr_text "GND plane on bottom"
-		(at 145.975 95.475 0)
+		(at 146.25 93.75 0)
 		(layer "F.SilkS")
 		(uuid "b3602ec7-fb47-4fea-911e-60ce0c4c4ba2")
 		(effects
