@@ -1430,8 +1430,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 151.13 30.48 270)
-		(mirror x)
+		(at 151.13 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1439,7 +1438,7 @@
 		(dnp no)
 		(uuid "26c25b80-9b8f-4249-a3c2-a9b209ac2216")
 		(property "Reference" "J12"
-			(at 154.686 30.48 0)
+			(at 151.13 26.924 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1447,7 +1446,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 154.94 30.7974 0)
+			(at 150.8126 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1771,7 +1770,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 170.18 30.48 90)
+		(at 170.18 30.48 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1779,7 +1779,7 @@
 		(dnp no)
 		(uuid "3bb1bb82-ae95-4adf-9a01-4abc03abd47f")
 		(property "Reference" "J5"
-			(at 166.624 30.48 0)
+			(at 170.18 26.924 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1787,7 +1787,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 166.37 30.7974 0)
+			(at 170.4974 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1875,7 +1875,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 170.18 55.88 90)
+		(at 170.18 55.88 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1883,7 +1884,7 @@
 		(dnp no)
 		(uuid "487d444c-da12-46dc-b2b2-6f6068ff3ee4")
 		(property "Reference" "J7"
-			(at 166.624 55.88 0)
+			(at 170.18 52.324 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1891,7 +1892,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 166.37 56.1974 0)
+			(at 170.4974 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2083,7 +2084,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 127 30.48 90)
+		(at 127 30.48 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2091,7 +2093,7 @@
 		(dnp no)
 		(uuid "599e83a3-f380-4653-ba4a-fae3457a6fbf")
 		(property "Reference" "J11"
-			(at 123.444 30.48 0)
+			(at 127 26.924 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2099,7 +2101,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 123.19 30.7974 0)
+			(at 127.3174 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2423,7 +2425,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 228.6 34.29 90)
+		(at 228.6 34.29 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2431,7 +2434,7 @@
 		(dnp no)
 		(uuid "7ce71621-88df-4c34-ada3-a0c40466fafa")
 		(property "Reference" "J1"
-			(at 225.044 34.29 0)
+			(at 228.6 30.734 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2439,7 +2442,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 224.79 34.6074 0)
+			(at 228.9174 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2527,8 +2530,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 194.31 55.88 270)
-		(mirror x)
+		(at 194.31 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2536,7 +2538,7 @@
 		(dnp no)
 		(uuid "80766c82-0b05-4a00-9a1c-dba20d170fb2")
 		(property "Reference" "J8"
-			(at 197.866 55.88 0)
+			(at 194.31 52.324 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2544,7 +2546,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 198.12 56.1974 0)
+			(at 193.9926 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2632,7 +2634,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 227.33 69.85 90)
+		(at 227.33 69.85 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2640,7 +2643,7 @@
 		(dnp no)
 		(uuid "aa652c85-590e-47a1-92a4-740430001b67")
 		(property "Reference" "J3"
-			(at 223.774 69.85 0)
+			(at 227.33 66.294 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2648,7 +2651,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 223.52 70.1674 0)
+			(at 227.6474 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2974,8 +2977,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 194.31 81.28 270)
-		(mirror x)
+		(at 194.31 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2983,7 +2985,7 @@
 		(dnp no)
 		(uuid "b04e70bb-bdc6-4caa-a6b1-9ef724379a8d")
 		(property "Reference" "J10"
-			(at 197.866 81.28 0)
+			(at 194.31 77.724 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2991,7 +2993,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 198.12 81.5974 0)
+			(at 193.9926 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3079,7 +3081,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 170.18 81.28 90)
+		(at 170.18 81.28 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3087,7 +3090,7 @@
 		(dnp no)
 		(uuid "c62a8b26-1799-4129-82c4-e4b92be501f9")
 		(property "Reference" "J9"
-			(at 166.624 81.28 0)
+			(at 170.18 77.724 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3095,7 +3098,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 166.37 81.5974 0)
+			(at 170.4974 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3745,8 +3748,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 194.31 30.48 270)
-		(mirror x)
+		(at 194.31 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3754,7 +3756,7 @@
 		(dnp no)
 		(uuid "f17ef532-f3f6-4ca0-b6bc-b9ecde1d11fa")
 		(property "Reference" "J6"
-			(at 197.866 30.48 0)
+			(at 194.31 26.924 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3762,7 +3764,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 198.12 30.7974 0)
+			(at 193.9926 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
