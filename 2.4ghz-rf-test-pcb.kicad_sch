@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "f1af2708-32cb-414d-8318-932b0a1126b9")
 	(paper "A4")
+	(title_block
+		(title "2.4Ghz rf test board")
+		(date "2025-08-17")
+		(rev "01")
+		(company "Rémi Ait-Younes")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_Coaxial"
 			(pin_names
