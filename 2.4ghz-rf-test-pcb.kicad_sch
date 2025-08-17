@@ -651,6 +651,18 @@
 		(uuid 836fafef-cc5e-4bd2-9fa9-21757480851a)
 	)
 	(rectangle
+		(start 220.98 127)
+		(end 264.16 161.29)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid c7aa47ba-717c-42b5-8728-5b928753d255)
+	)
+	(rectangle
 		(start 220.98 22.86)
 		(end 264.16 54.61)
 		(stroke
@@ -703,6 +715,27 @@
 			)
 		)
 		(uuid "2a5c5240-0114-4849-8027-0b3bcbbeab2d")
+	)
+	(text "GND plane on bottom"
+		(exclude_from_sim no)
+		(at 243.078 132.334 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+				(color 255 153 0 1)
+			)
+		)
+		(uuid "2cb8306e-cbb9-4a65-b971-a173f56077da")
+	)
+	(text "ESP32-S3 POC/Devboard antenna"
+		(exclude_from_sim no)
+		(at 241.554 129.794 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2f1ff531-8a34-470b-8001-45c51e246f6d")
 	)
 	(text "ESP32-S3 POC/Devboard antenna"
 		(exclude_from_sim no)
@@ -807,10 +840,22 @@
 		(uuid "4b86d03b-34cf-48e6-83a4-faf449ffc2e9")
 	)
 	(junction
+		(at 248.92 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72b81529-6ff2-4cf6-93e0-a7c2f47c521f")
+	)
+	(junction
 		(at 236.22 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83184ee1-905c-4fdb-ba53-988295942f46")
+	)
+	(junction
+		(at 236.22 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e2d70ac-2167-4bf0-b0d7-214133d7f704")
 	)
 	(wire
 		(pts
@@ -844,6 +889,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 143.51) (xy 248.92 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09cebd0c-e412-42b2-b0b0-11be7725ae0a")
+	)
+	(wire
+		(pts
 			(xy 170.18 60.96) (xy 170.18 63.5)
 		)
 		(stroke
@@ -851,6 +906,16 @@
 			(type default)
 		)
 		(uuid "0d0bbe24-6000-4974-81f4-648103e38051")
+	)
+	(wire
+		(pts
+			(xy 252.73 140.97) (xy 248.92 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19e32cae-47c2-4b48-a0b0-f1f1a2aaf5c3")
 	)
 	(wire
 		(pts
@@ -904,6 +969,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 146.05) (xy 227.33 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5087046c-0eb6-4c71-8419-bf06f90db60b")
+	)
+	(wire
+		(pts
 			(xy 250.19 36.83) (xy 250.19 34.29)
 		)
 		(stroke
@@ -931,6 +1006,16 @@
 			(type default)
 		)
 		(uuid "59981c4a-727e-4249-aa24-eb743a54346a")
+	)
+	(wire
+		(pts
+			(xy 248.92 151.13) (xy 248.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a6ac47d-09ea-40ab-b3f1-0ef330350eac")
 	)
 	(wire
 		(pts
@@ -984,6 +1069,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 143.51) (xy 236.22 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72a1f687-4bea-4dfa-abdf-af20c9970e71")
+	)
+	(wire
+		(pts
 			(xy 194.31 86.36) (xy 194.31 88.9)
 		)
 		(stroke
@@ -991,6 +1086,16 @@
 			(type default)
 		)
 		(uuid "78a70404-32e7-46c6-ac00-066966e9971f")
+	)
+	(wire
+		(pts
+			(xy 238.76 140.97) (xy 236.22 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b5b1a95-0d2e-4967-a431-039d7ed3cca8")
 	)
 	(wire
 		(pts
@@ -1011,6 +1116,16 @@
 			(type default)
 		)
 		(uuid "82ecfa28-605d-452e-9484-2a4f1e91f70d")
+	)
+	(wire
+		(pts
+			(xy 232.41 140.97) (xy 236.22 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c3a5619-1ec3-49eb-8757-909021dba1e2")
 	)
 	(wire
 		(pts
@@ -1084,6 +1199,26 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 146.05) (xy 257.81 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b80b1ddb-4f7e-42f9-8c05-52fc3e85ea06")
+	)
+	(wire
+		(pts
+			(xy 248.92 140.97) (xy 246.38 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be375c29-0f5f-48d7-9967-6bbd6afacd1d")
+	)
+	(wire
+		(pts
 			(xy 240.03 34.29) (xy 237.49 34.29)
 		)
 		(stroke
@@ -1131,6 +1266,16 @@
 			(type default)
 		)
 		(uuid "cb4ec37f-c161-4ed4-8b87-16df647bc4ba")
+	)
+	(wire
+		(pts
+			(xy 236.22 151.13) (xy 236.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d14ad731-1620-4ba6-9c8c-7aed2ae279f7")
 	)
 	(wire
 		(pts
@@ -1915,6 +2060,113 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 236.22 147.32 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp yes)
+		(uuid "2fc61661-8bab-486e-b81f-8d5af3da10f0")
+		(property "Reference" "C7"
+			(at 242.062 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 242.062 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 235.2548 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Basic" "X"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C76899"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4b87ba87-4103-4e68-9b69-efa2093862fd")
+		)
+		(pin "1"
+			(uuid "b0da3662-d23d-486b-b390-a66cb05d5150")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_Coaxial")
 		(at 257.81 69.85 0)
 		(unit 1)
@@ -2571,6 +2823,111 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
+		(at 227.33 140.97 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5409fedc-b33d-467b-9189-4054ee67ad85")
+		(property "Reference" "J15"
+			(at 227.33 137.414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 227.6474 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Hirose (HRS)"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Basic" "X"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C88374"
+			(at 227.33 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b8c4a455-01e9-47c6-8698-80a1b16c9636")
+		)
+		(pin "1"
+			(uuid "ca3126e0-e528-4cd4-9447-cc223198a838")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
 		(at 127 30.48 0)
 		(mirror y)
 		(unit 1)
@@ -2914,6 +3271,71 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 257.81 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63b31fec-ec53-49f2-a0c1-ff4077af73f8")
+		(property "Reference" "#PWR024"
+			(at 257.81 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "268582e7-10c3-4d9b-858b-c168a8abf585")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 227.33 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2972,6 +3394,71 @@
 			(project "2.4ghz-rf-test-pcb"
 				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 227.33 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6b60e9fa-212f-42a5-b77d-287a0edc9b83")
+		(property "Reference" "#PWR021"
+			(at 227.33 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 227.33 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8be4491e-fd39-434c-91fb-8f260e6d2c95")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -3294,6 +3781,282 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
+		(at 257.81 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b3038dd-9bb9-49b2-9dd0-0c2b166e658a")
+		(property "Reference" "J16"
+			(at 257.81 137.414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 257.4926 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Hirose (HRS)"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Basic" "X"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C88374"
+			(at 257.81 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "25034de7-f359-4912-a8b9-d4217218888d")
+		)
+		(pin "1"
+			(uuid "5071b5ef-ab21-4545-ba48-9327dec298b0")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 242.57 140.97 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp yes)
+		(uuid "9b122196-15dd-4aba-807c-8b869f9b1c7c")
+		(property "Reference" "L4"
+			(at 242.57 137.922 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L"
+			(at 242.57 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 242.57 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 242.57 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 242.57 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+			(at 242.57 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Basic" "X"
+			(at 242.57 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C412269"
+			(at 242.57 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7c6e55ff-b68c-4c77-99fe-9286e3cf004b")
+		)
+		(pin "1"
+			(uuid "01ed82e9-da25-407d-8320-25af6df66b1d")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 236.22 152.4 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a94f237f-83c2-4c52-96ae-08d3ae542906")
+		(property "Reference" "#PWR022"
+			(at 236.22 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 236.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ce39fc06-6329-4f74-b447-4e10756fc120")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
 		(at 227.33 69.85 0)
 		(mirror y)
 		(unit 1)
@@ -3573,6 +4336,73 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 248.92 152.4 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae82cfba-a92d-4150-aa54-054cbcc5014c")
+		(property "Reference" "#PWR023"
+			(at 248.92 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.92 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b77e5337-0df2-44e8-a370-50112495f7b0")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 194.31 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3800,6 +4630,113 @@
 			(project "2.4ghz-rf-test-pcb"
 				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 248.92 147.32 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp yes)
+		(uuid "b5350bbc-67e1-434f-891e-64ae0d4ce9a6")
+		(property "Reference" "C8"
+			(at 254.254 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 255.524 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 247.9548 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 248.92 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 248.92 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 248.92 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+			(at 248.92 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Basic" "X"
+			(at 248.92 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C76899"
+			(at 248.92 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "020b6c8b-d446-4679-b982-69009e4b4521")
+		)
+		(pin "1"
+			(uuid "12042239-85c4-42f1-b450-09a6958b653f")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "C8")
 					(unit 1)
 				)
 			)
