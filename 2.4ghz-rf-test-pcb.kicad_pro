@@ -514,7 +514,9 @@
     "meta": {
       "version": 4
     },
-    "net_colors": null,
+    "net_colors": {
+      "GND": "rgb(176, 176, 176)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": []
   },

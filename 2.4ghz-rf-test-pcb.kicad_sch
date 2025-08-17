@@ -8649,7 +8649,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C21189"
+		(property "JLCPCB Part #" "C17168"
 			(at 123.19 57.15 90)
 			(effects
 				(font
@@ -8667,7 +8667,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "0603WAF0000T5E"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 123.19 57.15 90)
 			(effects
 				(font
@@ -8917,7 +8917,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C21189"
+		(property "JLCPCB Part #" "C17168"
 			(at 123.19 86.36 90)
 			(effects
 				(font
@@ -8935,7 +8935,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "0603WAF0000T5E"
+		(property "Manufacturer Part Number" "0402WGF0000TCE"
 			(at 123.19 86.36 90)
 			(effects
 				(font
