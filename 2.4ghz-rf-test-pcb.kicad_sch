@@ -5797,7 +5797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:ADWH001"
+		(property "Footprint" "RF_Antenna:Johanson_2450AT18x100"
 			(at 139.7 116.84 0)
 			(effects
 				(font
@@ -7779,7 +7779,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:ADWH001"
+		(property "Footprint" "Library:2450AT18D0100001E"
 			(at 139.7 87.63 0)
 			(effects
 				(font
