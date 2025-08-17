@@ -175,6 +175,119 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Antenna"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "AE"
+				(at -1.905 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "Antenna"
+				(at -1.905 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Antenna"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "antenna"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Antenna_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Antenna_1_1"
+				(pin input line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -639,8 +752,8 @@
 		(uuid 7eae23f0-0240-4031-925d-c02914441670)
 	)
 	(rectangle
-		(start 119.126 22.606)
-		(end 159.766 45.72)
+		(start 162.306 98.806)
+		(end 202.946 121.92)
 		(stroke
 			(width 0)
 			(type dash)
@@ -673,6 +786,18 @@
 			(type none)
 		)
 		(uuid c912cc9e-2509-4c15-9fb2-7d513e292302)
+	)
+	(rectangle
+		(start 110.49 22.86)
+		(end 144.78 45.974)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid d1f350e7-bf45-4742-8a36-f06e9ba52681)
 	)
 	(text "50Ω 50mm microstrip"
 		(exclude_from_sim no)
@@ -737,6 +862,16 @@
 		)
 		(uuid "2f1ff531-8a34-470b-8001-45c51e246f6d")
 	)
+	(text "ADWH001 chip antenna"
+		(exclude_from_sim no)
+		(at 130.556 25.654 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "380cb56a-a416-43c4-9fd9-7612f36bad6c")
+	)
 	(text "ESP32-S3 POC/Devboard antenna"
 		(exclude_from_sim no)
 		(at 241.554 25.654 0)
@@ -749,7 +884,7 @@
 	)
 	(text "50Ω 10cm microstrip"
 		(exclude_from_sim no)
-		(at 139.7 25.4 0)
+		(at 182.88 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -969,6 +1104,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 30.48) (xy 124.46 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "507fbb30-cc18-46ee-9c7c-5dc7e3f85b2e")
+	)
+	(wire
+		(pts
 			(xy 227.33 146.05) (xy 227.33 152.4)
 		)
 		(stroke
@@ -989,7 +1134,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 35.56) (xy 151.13 38.1)
+			(xy 194.31 111.76) (xy 194.31 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1149,6 +1294,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 40.64) (xy 132.08 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b3772ee-ab44-4b24-8de7-61b764b2ca8a")
+	)
+	(wire
+		(pts
 			(xy 257.81 110.49) (xy 257.81 116.84)
 		)
 		(stroke
@@ -1179,6 +1334,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 35.56) (xy 115.57 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aad77ec2-70a5-49ee-a3cc-d86e42c9d155")
+	)
+	(wire
+		(pts
 			(xy 248.92 69.85) (xy 246.38 69.85)
 		)
 		(stroke
@@ -1196,6 +1361,16 @@
 			(type default)
 		)
 		(uuid "afc95288-a702-414f-9477-76729ff96e4e")
+	)
+	(wire
+		(pts
+			(xy 120.65 30.48) (xy 124.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b52fa018-25d8-4825-826b-dc55fa05a69c")
 	)
 	(wire
 		(pts
@@ -1249,7 +1424,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 30.48) (xy 146.05 30.48)
+			(xy 175.26 106.68) (xy 189.23 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1289,7 +1464,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 35.56) (xy 127 38.1)
+			(xy 170.18 111.76) (xy 170.18 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1306,6 +1481,16 @@
 			(type default)
 		)
 		(uuid "e1fbac35-6822-4a76-bd95-0cdb3c8ff27e")
+	)
+	(wire
+		(pts
+			(xy 132.08 40.64) (xy 132.08 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e29375b4-7a3c-4542-9830-a1302cc91f9f")
 	)
 	(wire
 		(pts
@@ -1824,6 +2009,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Antenna")
+		(at 132.08 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "141799ee-556f-4ac9-afd7-925417f0eeb4")
+		(property "Reference" "AE1"
+			(at 134.62 32.3849 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Antenna"
+			(at 134.62 34.9249 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 132.08 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Antenna"
+			(at 132.08 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c53d1c4-c4de-46a5-9b6a-b68bd1c31ef8")
+		)
+		(instances
+			(project ""
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 170.18 38.1 0)
 		(unit 1)
@@ -1957,7 +2209,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 151.13 30.48 0)
+		(at 194.31 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1965,7 +2217,7 @@
 		(dnp no)
 		(uuid "26c25b80-9b8f-4249-a3c2-a9b209ac2216")
 		(property "Reference" "J12"
-			(at 151.13 26.924 0)
+			(at 194.31 103.124 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1973,7 +2225,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 150.8126 26.67 0)
+			(at 193.9926 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1982,7 +2234,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1991,7 +2243,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2000,7 +2252,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2009,7 +2261,7 @@
 			)
 		)
 		(property "Manufacturer" "Hirose (HRS)"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2018,7 +2270,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2027,7 +2279,7 @@
 			)
 		)
 		(property "Basic" "X"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2036,7 +2288,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C88374"
-			(at 151.13 30.48 0)
+			(at 194.31 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2928,7 +3180,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 127 30.48 0)
+		(at 170.18 106.68 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2937,7 +3189,7 @@
 		(dnp no)
 		(uuid "599e83a3-f380-4653-ba4a-fae3457a6fbf")
 		(property "Reference" "J11"
-			(at 127 26.924 0)
+			(at 170.18 103.124 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2945,7 +3197,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 127.3174 26.67 0)
+			(at 170.4974 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2954,7 +3206,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2963,7 +3215,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2972,7 +3224,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2981,7 +3233,7 @@
 			)
 		)
 		(property "Manufacturer" "Hirose (HRS)"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2990,7 +3242,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2999,7 +3251,7 @@
 			)
 		)
 		(property "Basic" "X"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3008,7 +3260,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C88374"
-			(at 127 30.48 0)
+			(at 170.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3026,6 +3278,111 @@
 			(project "2.4ghz-rf-test-pcb"
 				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
 					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 115.57 30.48 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5d11dfb7-94e1-488b-8830-bd742e231816")
+		(property "Reference" "J17"
+			(at 115.57 26.924 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 115.8874 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Hirose (HRS)"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Basic" "X"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C88374"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2eb507b4-4193-46b3-b8e7-b98d6f44f466")
+		)
+		(pin "1"
+			(uuid "24fec528-ccc3-4c86-b212-756c54610d6a")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -4847,6 +5204,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 115.57 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb8c03fc-9518-41e6-8e7b-575ac067ce06")
+		(property "Reference" "#PWR025"
+			(at 115.57 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba068a72-f1e4-48fd-b1e1-c67c74931af6")
+		)
+		(instances
+			(project "2.4ghz-rf-test-pcb"
+				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_Coaxial")
 		(at 170.18 81.28 0)
 		(mirror y)
@@ -4953,7 +5375,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 38.1 0)
+		(at 170.18 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4961,7 +5383,7 @@
 		(dnp no)
 		(uuid "cde46be5-5309-4b3a-91c5-59c92cdb5377")
 		(property "Reference" "#PWR015"
-			(at 127 44.45 0)
+			(at 170.18 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4970,7 +5392,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 43.18 0)
+			(at 170.18 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4978,7 +5400,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 38.1 0)
+			(at 170.18 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4987,7 +5409,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 38.1 0)
+			(at 170.18 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4996,7 +5418,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 127 38.1 0)
+			(at 170.18 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5556,7 +5978,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 38.1 0)
+		(at 194.31 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5564,7 +5986,7 @@
 		(dnp no)
 		(uuid "f047d2e3-45a1-4cb5-9e31-80ff284b4bf4")
 		(property "Reference" "#PWR016"
-			(at 151.13 44.45 0)
+			(at 194.31 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5573,7 +5995,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 43.18 0)
+			(at 194.31 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5581,7 +6003,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 38.1 0)
+			(at 194.31 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5590,7 +6012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 38.1 0)
+			(at 194.31 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5599,7 +6021,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 38.1 0)
+			(at 194.31 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
