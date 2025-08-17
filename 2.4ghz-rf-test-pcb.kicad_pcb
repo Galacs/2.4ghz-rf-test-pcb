@@ -216,6 +216,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C22467616"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d3b36b3-7560-4b84-a1e8-958c9327c8c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "MyAntenna"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8328099e-dd95-4886-86d5-c4fc6080b241")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "ADWH001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "610c66fd-0e4e-4d0e-9666-ca986d9975ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/141799ee-556f-4ac9-afd7-925417f0eeb4")
 		(sheetname "/")
 		(sheetfile "2.4ghz-rf-test-pcb.kicad_sch")
@@ -371,7 +410,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -949,7 +988,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1527,7 +1566,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2103,7 +2142,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" "LQG15HS2N7S02D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2129,7 +2168,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" "C77108"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2574,7 +2613,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2587,7 +2626,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2613,7 +2652,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2840,7 +2879,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3403,7 +3442,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3416,7 +3455,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3442,7 +3481,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3669,7 +3708,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4247,7 +4286,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4810,7 +4849,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4823,7 +4862,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4849,7 +4888,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5061,7 +5100,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5074,7 +5113,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5100,7 +5139,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5309,7 +5348,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5887,7 +5926,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6452,6 +6491,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C89334"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19df099e-4660-4c59-a0b6-17fee09fea92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Johanson Dielectrics "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af46a2c9-4340-48fa-b1bf-be14a1331fa7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "2450AT18A100E"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb4333a9-4224-4515-99b8-43222b3d98bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/907701fa-fea0-4b3d-9239-69602394d10c")
 		(sheetname "/")
 		(sheetfile "2.4ghz-rf-test-pcb.kicad_sch")
@@ -6684,7 +6762,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7247,7 +7325,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Guangdong Fenghua Advanced Tech (FH)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7260,7 +7338,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" "0402CG1R0C500NT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7286,7 +7364,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" "C1550"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7513,7 +7591,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8342,7 +8420,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8907,6 +8985,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C2917718"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a96e0b0-93d2-4882-8183-0537e6943d72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Johanson Dielectrics "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d979d114-a95a-409a-83d6-d53ee5f83bcf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "2450AT18D0100E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d4169ad-5e50-4d20-8d51-40c127bedcc4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/dec64a10-2d27-4fe1-88bd-b8e602054065")
 		(sheetname "/")
 		(sheetfile "2.4ghz-rf-test-pcb.kicad_sch")
@@ -9064,7 +9181,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9077,7 +9194,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9103,7 +9220,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9328,7 +9445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" "LQG15HS2N7S02D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9354,7 +9471,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" "C77108"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9563,7 +9680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10377,6 +10494,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C21189"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "528a9b69-a8a9-4bdc-8b04-679d50a4bd32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8e81888-66fe-44ab-bb7a-f58bcf81c5ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF0000T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6488ae0a-5d70-497e-af88-69bc9037dc2a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f1ff2d76-c6dc-40e4-b449-b0ef78d55f94")
 		(sheetname "/")
@@ -10591,7 +10747,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11156,6 +11312,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C22467616"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4b90663-3897-4157-90c2-6b7754bf0d09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "MyAntenna"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f39404cb-6b00-468d-b594-72b34507d61b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "ADWH001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "deff91b9-3cea-4c8c-87d9-f0b7147fefab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/67fca563-a772-4ec2-b4f0-51c7c6381d88")
 		(sheetname "/")
 		(sheetfile "2.4ghz-rf-test-pcb.kicad_sch")
@@ -11292,6 +11487,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C21189"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9477efe-676f-445c-ae25-84a23dd51256")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e9f2f98-ca94-4c3b-a94e-5f132913b4c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF0000T5E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48567565-bc07-4b7b-abed-af02bcca6109")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11495,7 +11729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11508,7 +11742,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11534,7 +11768,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11997,7 +12231,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12010,7 +12244,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12036,7 +12270,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12263,7 +12497,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12841,7 +13075,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13419,7 +13653,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13982,7 +14216,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13995,7 +14229,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14021,7 +14255,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14248,7 +14482,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14826,7 +15060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15402,7 +15636,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" "LQG15HS3N9S02D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15428,7 +15662,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" "C77109"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15622,7 +15856,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15635,7 +15869,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15661,7 +15895,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15855,7 +16089,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15868,7 +16102,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15894,7 +16128,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16121,7 +16355,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16699,7 +16933,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17258,6 +17492,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77108"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b55d6c2d-0c44-4e8a-b980-9bda8bdb6c2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b20da2e-73bd-4b3b-94a4-3bfe67a29190")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "LQG15HS2N7S02D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b33c5cde-9d60-4611-b482-8d4e9e48004f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19951,7 +20224,7 @@
 		)
 	)
 	(gr_text "ADWH001"
-		(at 125.5 62 0)
+		(at 125.642473 62.078153 0)
 		(layer "F.SilkS")
 		(uuid "bbe17deb-0f15-4f0a-849a-8763a7096f49")
 		(effects
@@ -24893,12 +25166,12 @@
 		(uuid "99208772-4689-40bc-ad93-edbb04a9a8bc")
 	)
 	(segment
-		(start 180.475 108.525)
-		(end 180.475 110.495)
+		(start 180.5 108.55)
+		(end 180.475 108.525)
 		(width 0.447)
 		(layer "F.Cu")
 		(net 20)
-		(uuid "0d1a1599-4148-414d-bd9d-837022324d6c")
+		(uuid "3638eff2-b733-47a9-b147-2372e3539acf")
 	)
 	(segment
 		(start 180.475 109.995)
@@ -24907,6 +25180,14 @@
 		(layer "F.Cu")
 		(net 20)
 		(uuid "d0479c88-147b-4908-8954-f7a1ccc4a5a8")
+	)
+	(segment
+		(start 180.5 110.02)
+		(end 180.5 108.55)
+		(width 0.447)
+		(layer "F.Cu")
+		(net 20)
+		(uuid "e3e000ac-278a-41ad-bb3e-03dfc3421c0f")
 	)
 	(segment
 		(start 180.5 113.03)
@@ -25270,40 +25551,38 @@
 				(xy 180.924148 111.552906) (xy 180.924 111.546858) (xy 180.924 111.398902) (xy 180.943685 111.331863)
 				(xy 180.947282 111.327398) (xy 180.947002 111.327202) (xy 180.953219 111.31832) (xy 180.953224 111.318316)
 				(xy 181.003972 111.209487) (xy 181.0105 111.159901) (xy 181.010499 110.8001) (xy 181.003972 110.750513)
-				(xy 180.953224 110.641684) (xy 180.935319 110.623779) (xy 180.920615 110.596851) (xy 180.904023 110.571033)
-				(xy 180.903131 110.564832) (xy 180.901834 110.562456) (xy 180.899 110.536098) (xy 180.899 110.463902)
-				(xy 180.918685 110.396863) (xy 180.935319 110.376221) (xy 180.953224 110.358316) (xy 181.003972 110.249487)
-				(xy 181.0105 110.199901) (xy 181.010499 109.8401) (xy 181.003972 109.790513) (xy 180.953224 109.681684)
-				(xy 180.935319 109.663779) (xy 180.901834 109.602456) (xy 180.899 109.576098) (xy 180.899 109.294088)
-				(xy 180.918685 109.227049) (xy 180.949366 109.194318) (xy 180.972216 109.177453) (xy 181.04715 109.12215)
-				(xy 181.127793 109.012882) (xy 181.150219 108.94879) (xy 181.172646 108.884701) (xy 181.172646 108.884699)
-				(xy 181.1755 108.854269) (xy 181.1755 108.19573) (xy 181.172646 108.1653) (xy 181.172646 108.165299)
-				(xy 181.169026 108.154953) (xy 181.165465 108.085174) (xy 181.200195 108.024547) (xy 181.262189 107.992321)
-				(xy 181.286068 107.99) (xy 181.425 107.99) (xy 181.425 105.9) (xy 179.525 105.9) (xy 179.525 107.99)
-				(xy 179.663932 107.99) (xy 179.730971 108.009685) (xy 179.776726 108.062489) (xy 179.78667 108.131647)
-				(xy 179.780974 108.154953) (xy 179.777353 108.165299) (xy 179.777353 108.1653) (xy 179.7745 108.19573)
-				(xy 179.7745 108.854269) (xy 179.777353 108.884699) (xy 179.777353 108.884701) (xy 179.822206 109.01288)
-				(xy 179.822207 109.012882) (xy 179.90285 109.12215) (xy 179.966761 109.169318) (xy 180.000634 109.194318)
-				(xy 180.042885 109.249966) (xy 180.051 109.294088) (xy 180.051 109.645135) (xy 180.039382 109.697539)
-				(xy 179.996027 109.790512) (xy 179.996027 109.790513) (xy 179.9895 109.840097) (xy 179.9895 110.199894)
-				(xy 179.989501 110.1999) (xy 179.996028 110.249487) (xy 179.996029 110.249489) (xy 179.996029 110.24949)
-				(xy 180.039382 110.342459) (xy 180.041494 110.351298) (xy 180.044764 110.356035) (xy 180.04914 110.383285)
-				(xy 180.050933 110.390785) (xy 180.051 110.39282) (xy 180.051 110.550821) (xy 180.056928 110.572944)
-				(xy 180.057397 110.587192) (xy 180.052081 110.607776) (xy 180.051575 110.629032) (xy 180.045847 110.643675)
-				(xy 179.996027 110.750516) (xy 179.9895 110.800097) (xy 179.9895 111.159894) (xy 179.989501 111.1599)
-				(xy 179.996028 111.209487) (xy 179.996029 111.209489) (xy 179.996029 111.20949) (xy 180.046776 111.318317)
-				(xy 180.052998 111.327202) (xy 180.049677 111.329527) (xy 180.054384 111.338148) (xy 180.070977 111.363967)
-				(xy 180.071868 111.370167) (xy 180.073166 111.372544) (xy 180.076 111.398902) (xy 180.076 111.602727)
-				(xy 180.063401 111.657186) (xy 180.029356 111.726827) (xy 180.029356 111.726828) (xy 180.029355 111.72683)
-				(xy 180.0195 111.794472) (xy 180.0195 112.205528) (xy 180.027947 112.263506) (xy 180.029355 112.273171)
-				(xy 180.063401 112.342812) (xy 180.066197 112.354899) (xy 180.070977 112.362337) (xy 180.076 112.397272)
-				(xy 180.076 112.59049) (xy 180.056315 112.657529) (xy 180.041395 112.676042) (xy 180.040366 112.677485)
-				(xy 179.989355 112.781828) (xy 179.989355 112.78183) (xy 179.9795 112.849472) (xy 179.9795 112.849477)
-				(xy 179.9795 112.876) (xy 179.959815 112.943039) (xy 179.907011 112.988794) (xy 179.8555 113) (xy 176.123431 113)
-				(xy 176.123431 120.6755) (xy 176.12088 120.684185) (xy 176.122169 120.693147) (xy 176.11119 120.717187)
-				(xy 176.103746 120.742539) (xy 176.096905 120.748466) (xy 176.093144 120.756703) (xy 176.070909 120.770992)
-				(xy 176.050942 120.788294) (xy 176.040427 120.790581) (xy 176.034366 120.794477) (xy 176 120.799418)
-				(xy 176 105) (xy 184.7995 105)
+				(xy 180.953224 110.641684) (xy 180.899221 110.587681) (xy 180.865736 110.526358) (xy 180.87072 110.456666)
+				(xy 180.899221 110.412319) (xy 180.953224 110.358316) (xy 181.003972 110.249487) (xy 181.0105 110.199901)
+				(xy 181.010499 109.8401) (xy 181.003972 109.790513) (xy 180.953224 109.681684) (xy 180.953223 109.681683)
+				(xy 180.953223 109.681682) (xy 180.947002 109.672798) (xy 180.950322 109.670472) (xy 180.926834 109.627456)
+				(xy 180.924 109.601098) (xy 180.924 109.275636) (xy 180.943685 109.208597) (xy 180.974367 109.175866)
+				(xy 180.974948 109.175436) (xy 181.04715 109.12215) (xy 181.127793 109.012882) (xy 181.150219 108.94879)
+				(xy 181.172646 108.884701) (xy 181.172646 108.884699) (xy 181.1755 108.854269) (xy 181.1755 108.19573)
+				(xy 181.172646 108.1653) (xy 181.172646 108.165299) (xy 181.169026 108.154953) (xy 181.165465 108.085174)
+				(xy 181.200195 108.024547) (xy 181.262189 107.992321) (xy 181.286068 107.99) (xy 181.425 107.99)
+				(xy 181.425 105.9) (xy 179.525 105.9) (xy 179.525 107.99) (xy 179.663932 107.99) (xy 179.730971 108.009685)
+				(xy 179.776726 108.062489) (xy 179.78667 108.131647) (xy 179.780974 108.154953) (xy 179.777353 108.165299)
+				(xy 179.777353 108.1653) (xy 179.7745 108.19573) (xy 179.7745 108.854269) (xy 179.777353 108.884699)
+				(xy 179.777353 108.884701) (xy 179.822206 109.01288) (xy 179.822207 109.012882) (xy 179.90285 109.12215)
+				(xy 180.012118 109.202793) (xy 180.019595 109.208311) (xy 180.018423 109.209898) (xy 180.060008 109.250361)
+				(xy 180.076 109.311272) (xy 180.076 109.601098) (xy 180.056315 109.668137) (xy 180.052717 109.672601)
+				(xy 180.052998 109.672798) (xy 180.046777 109.681682) (xy 179.996027 109.790514) (xy 179.9895 109.840097)
+				(xy 179.9895 110.199894) (xy 179.989501 110.1999) (xy 179.996028 110.249487) (xy 179.996029 110.249489)
+				(xy 179.996029 110.24949) (xy 180.046776 110.358316) (xy 180.100779 110.412319) (xy 180.134264 110.473642)
+				(xy 180.12928 110.543334) (xy 180.100779 110.587681) (xy 180.046776 110.641683) (xy 179.996027 110.750514)
+				(xy 179.9895 110.800097) (xy 179.9895 111.159894) (xy 179.989501 111.1599) (xy 179.996028 111.209487)
+				(xy 179.996029 111.209489) (xy 179.996029 111.20949) (xy 180.046776 111.318317) (xy 180.052998 111.327202)
+				(xy 180.049677 111.329527) (xy 180.054384 111.338148) (xy 180.070977 111.363967) (xy 180.071868 111.370167)
+				(xy 180.073166 111.372544) (xy 180.076 111.398902) (xy 180.076 111.602727) (xy 180.063401 111.657186)
+				(xy 180.029356 111.726827) (xy 180.029356 111.726828) (xy 180.029355 111.72683) (xy 180.0195 111.794472)
+				(xy 180.0195 112.205528) (xy 180.027947 112.263506) (xy 180.029355 112.273171) (xy 180.063401 112.342812)
+				(xy 180.066197 112.354899) (xy 180.070977 112.362337) (xy 180.076 112.397272) (xy 180.076 112.59049)
+				(xy 180.056315 112.657529) (xy 180.041395 112.676042) (xy 180.040366 112.677485) (xy 179.989355 112.781828)
+				(xy 179.989355 112.78183) (xy 179.9795 112.849472) (xy 179.9795 112.849477) (xy 179.9795 112.876)
+				(xy 179.959815 112.943039) (xy 179.907011 112.988794) (xy 179.8555 113) (xy 176.123431 113) (xy 176.123431 120.6755)
+				(xy 176.12088 120.684185) (xy 176.122169 120.693147) (xy 176.11119 120.717187) (xy 176.103746 120.742539)
+				(xy 176.096905 120.748466) (xy 176.093144 120.756703) (xy 176.070909 120.770992) (xy 176.050942 120.788294)
+				(xy 176.040427 120.790581) (xy 176.034366 120.794477) (xy 176 120.799418) (xy 176 105) (xy 184.7995 105)
 			)
 		)
 	)

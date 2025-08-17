@@ -2256,7 +2256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 107.95 86.36 0)
 			(effects
 				(font
@@ -2523,7 +2523,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 242.57 69.85 90)
 			(effects
 				(font
@@ -2532,7 +2532,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" ""
 			(at 242.57 69.85 90)
 			(effects
 				(font
@@ -2550,7 +2550,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" ""
 			(at 242.57 69.85 90)
 			(effects
 				(font
@@ -2637,7 +2637,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" "LQG15HS2N7S02D"
 			(at 242.57 105.41 90)
 			(effects
 				(font
@@ -2655,7 +2655,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" "C77108"
 			(at 242.57 105.41 90)
 			(effects
 				(font
@@ -2735,7 +2735,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 129.54 92.71 0)
 			(effects
 				(font
@@ -2744,7 +2744,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 129.54 92.71 0)
 			(effects
 				(font
@@ -2762,7 +2762,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 129.54 92.71 0)
 			(effects
 				(font
@@ -2898,6 +2898,33 @@
 			)
 		)
 		(property "Description" "Antenna"
+			(at 132.08 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C22467616"
+			(at 132.08 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MyAntenna"
+			(at 132.08 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "ADWH001"
 			(at 132.08 33.02 0)
 			(effects
 				(font
@@ -3179,7 +3206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 194.31 106.68 0)
 			(effects
 				(font
@@ -3342,7 +3369,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 236.22 147.32 0)
 			(effects
 				(font
@@ -3351,7 +3378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 236.22 147.32 0)
 			(effects
 				(font
@@ -3369,7 +3396,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 236.22 147.32 0)
 			(effects
 				(font
@@ -3455,7 +3482,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 257.81 69.85 0)
 			(effects
 				(font
@@ -3692,7 +3719,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 227.33 105.41 0)
 			(effects
 				(font
@@ -3797,7 +3824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 170.18 30.48 0)
 			(effects
 				(font
@@ -3895,7 +3922,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 116.84 92.71 0)
 			(effects
 				(font
@@ -3904,7 +3931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 116.84 92.71 0)
 			(effects
 				(font
@@ -3922,7 +3949,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 116.84 92.71 0)
 			(effects
 				(font
@@ -4009,7 +4036,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 170.18 55.88 0)
 			(effects
 				(font
@@ -4113,7 +4140,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 259.08 34.29 0)
 			(effects
 				(font
@@ -4210,7 +4237,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Guangdong Fenghua Advanced Tech (FH)"
 			(at 118.11 115.57 0)
 			(effects
 				(font
@@ -4219,7 +4246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" "0402CG1R0C500NT"
 			(at 118.11 115.57 0)
 			(effects
 				(font
@@ -4237,7 +4264,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" "C1550"
 			(at 118.11 115.57 0)
 			(effects
 				(font
@@ -4324,7 +4351,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 227.33 140.97 0)
 			(effects
 				(font
@@ -4429,7 +4456,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 170.18 106.68 0)
 			(effects
 				(font
@@ -4533,7 +4560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" "LQG15HS3N9S02D"
 			(at 128.27 115.57 0)
 			(effects
 				(font
@@ -4551,7 +4578,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" "C77109"
 			(at 128.27 115.57 0)
 			(effects
 				(font
@@ -4638,7 +4665,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 115.57 30.48 0)
 			(effects
 				(font
@@ -5103,6 +5130,33 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C22467616"
+			(at 139.7 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MyAntenna"
+			(at 139.7 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "ADWH001"
+			(at 139.7 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "34211292-4a41-4731-b83e-d49963a24ef7")
 		)
@@ -5243,7 +5297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 107.95 115.57 0)
 			(effects
 				(font
@@ -5454,7 +5508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 228.6 34.29 0)
 			(effects
 				(font
@@ -5558,7 +5612,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 194.31 55.88 0)
 			(effects
 				(font
@@ -5727,7 +5781,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 257.81 140.97 0)
 			(effects
 				(font
@@ -5816,6 +5870,33 @@
 			)
 		)
 		(property "Description" "Antenna"
+			(at 139.7 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C89334"
+			(at 139.7 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Johanson Dielectrics "
+			(at 139.7 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "2450AT18A100E"
 			(at 139.7 116.84 0)
 			(effects
 				(font
@@ -5957,7 +6038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 242.57 140.97 90)
 			(effects
 				(font
@@ -5966,7 +6047,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" ""
 			(at 242.57 140.97 90)
 			(effects
 				(font
@@ -5984,7 +6065,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" ""
 			(at 242.57 140.97 90)
 			(effects
 				(font
@@ -6064,7 +6145,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 129.54 63.5 0)
 			(effects
 				(font
@@ -6073,7 +6154,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 129.54 63.5 0)
 			(effects
 				(font
@@ -6091,7 +6172,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 129.54 63.5 0)
 			(effects
 				(font
@@ -6245,7 +6326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 107.95 57.15 0)
 			(effects
 				(font
@@ -6417,7 +6498,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 227.33 69.85 0)
 			(effects
 				(font
@@ -6515,7 +6596,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 248.92 76.2 0)
 			(effects
 				(font
@@ -6524,7 +6605,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 248.92 76.2 0)
 			(effects
 				(font
@@ -6542,7 +6623,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 248.92 76.2 0)
 			(effects
 				(font
@@ -6827,7 +6908,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 194.31 81.28 0)
 			(effects
 				(font
@@ -6990,7 +7071,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 248.92 147.32 0)
 			(effects
 				(font
@@ -6999,7 +7080,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 248.92 147.32 0)
 			(effects
 				(font
@@ -7017,7 +7098,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 248.92 147.32 0)
 			(effects
 				(font
@@ -7086,6 +7167,33 @@
 		)
 		(property "Description" "Inductor"
 			(at 123.19 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C77108"
+			(at 123.19 120.65 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 123.19 120.65 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "LQG15HS2N7S02D"
+			(at 123.19 120.65 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7170,7 +7278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 257.81 105.41 0)
 			(effects
 				(font
@@ -7407,7 +7515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 170.18 81.28 0)
 			(effects
 				(font
@@ -7700,7 +7808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 116.84 63.5 0)
 			(effects
 				(font
@@ -7709,7 +7817,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 116.84 63.5 0)
 			(effects
 				(font
@@ -7727,7 +7835,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 116.84 63.5 0)
 			(effects
 				(font
@@ -7798,6 +7906,33 @@
 			)
 		)
 		(property "Description" "Antenna"
+			(at 139.7 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C2917718"
+			(at 139.7 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Johanson Dielectrics "
+			(at 139.7 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "2450AT18D0100E"
 			(at 139.7 87.63 0)
 			(effects
 				(font
@@ -8013,7 +8148,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "LQW15AN2N7G80D"
+		(property "Manufacturer Part Number" "LQG15HS2N7S02D"
 			(at 243.84 34.29 90)
 			(effects
 				(font
@@ -8031,7 +8166,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C412269"
+		(property "JLCPCB Part #" "C77108"
 			(at 243.84 34.29 90)
 			(effects
 				(font
@@ -8420,7 +8555,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "U.FL-R-SMT-1(80)"
+		(property "Manufacturer Part Number" "SMDRI127-101MT"
 			(at 194.31 30.48 0)
 			(effects
 				(font
@@ -8507,6 +8642,33 @@
 		)
 		(property "Description" "Resistor"
 			(at 123.19 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C21189"
+			(at 123.19 57.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 123.19 57.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF0000T5E"
+			(at 123.19 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8652,7 +8814,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 236.22 76.2 0)
 			(effects
 				(font
@@ -8661,7 +8823,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
+		(property "Manufacturer Part Number" ""
 			(at 236.22 76.2 0)
 			(effects
 				(font
@@ -8679,7 +8841,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C76899"
+		(property "JLCPCB Part #" ""
 			(at 236.22 76.2 0)
 			(effects
 				(font
@@ -8748,6 +8910,33 @@
 		)
 		(property "Description" "Resistor"
 			(at 123.19 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C21189"
+			(at 123.19 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 123.19 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF0000T5E"
+			(at 123.19 86.36 90)
 			(effects
 				(font
 					(size 1.27 1.27)
