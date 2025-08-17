@@ -1147,12 +1147,6 @@
 		(uuid "1090cf99-3ae4-4443-868d-6ddafbb12082")
 	)
 	(junction
-		(at 129.54 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "229aa867-5390-46e1-81b6-9ea956e3adc9")
-	)
-	(junction
 		(at 248.92 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1213,16 +1207,16 @@
 		(uuid "bba5dc3b-acac-4967-b00c-33a226dca3fc")
 	)
 	(junction
-		(at 116.84 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2d0e541-4aa5-400c-9a2b-72afcfb1778a")
-	)
-	(junction
 		(at 129.54 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0043857-9bfc-4fce-8603-98021d953250")
+	)
+	(junction
+		(at 123.19 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe09af5e-3e30-4070-821d-a71fd4fa92ec")
 	)
 	(wire
 		(pts
@@ -1296,6 +1290,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 124.46) (xy 123.19 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d86de55-8460-436b-80d8-6e0a955fcc30")
+	)
+	(wire
+		(pts
 			(xy 139.7 66.04) (xy 139.7 63.5)
 		)
 		(stroke
@@ -1343,6 +1347,16 @@
 			(type default)
 		)
 		(uuid "1f875c2b-8ff7-4dbc-9125-cf79151aa925")
+	)
+	(wire
+		(pts
+			(xy 121.92 115.57) (xy 123.19 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "229902b0-85d5-48a4-bda0-746d9d66d2ea")
 	)
 	(wire
 		(pts
@@ -1396,6 +1410,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 115.57) (xy 135.89 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "420ad49b-fe55-419a-bd0f-a75f91d104a3")
+	)
+	(wire
+		(pts
 			(xy 237.49 44.45) (xy 237.49 45.72)
 		)
 		(stroke
@@ -1443,16 +1467,6 @@
 			(type default)
 		)
 		(uuid "51c70923-21b7-45b2-a8eb-e230ce845f84")
-	)
-	(wire
-		(pts
-			(xy 113.03 115.57) (xy 116.84 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55650315-37e1-4974-b644-77c286f06550")
 	)
 	(wire
 		(pts
@@ -1516,6 +1530,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 116.84) (xy 123.19 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a97f35-461b-4099-824d-a681ed0b9ed5")
+	)
+	(wire
+		(pts
 			(xy 116.84 59.69) (xy 116.84 57.15)
 		)
 		(stroke
@@ -1553,16 +1577,6 @@
 			(type default)
 		)
 		(uuid "6ac46b5f-0a62-4505-96ec-5e18b63ac9a4")
-	)
-	(wire
-		(pts
-			(xy 129.54 115.57) (xy 127 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b8a8666-7097-4615-b553-71995b4bc0a9")
 	)
 	(wire
 		(pts
@@ -1613,16 +1627,6 @@
 			(type default)
 		)
 		(uuid "72a1f687-4bea-4dfa-abdf-af20c9970e71")
-	)
-	(wire
-		(pts
-			(xy 116.84 118.11) (xy 116.84 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78380f4b-73e8-49c9-9aae-4af060abf660")
 	)
 	(wire
 		(pts
@@ -1693,16 +1697,6 @@
 			(type default)
 		)
 		(uuid "82ecfa28-605d-452e-9484-2a4f1e91f70d")
-	)
-	(wire
-		(pts
-			(xy 129.54 125.73) (xy 129.54 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85d29fa7-5802-447c-98dd-34ef9dbfa877")
 	)
 	(wire
 		(pts
@@ -1786,16 +1780,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 115.57) (xy 116.84 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6a6a99c-f27f-46e2-800b-8cfaf0e78292")
-	)
-	(wire
-		(pts
 			(xy 248.92 107.95) (xy 248.92 105.41)
 		)
 		(stroke
@@ -1863,26 +1847,6 @@
 			(type default)
 		)
 		(uuid "b831c802-2a7d-46d2-b775-ea9c850c7f41")
-	)
-	(wire
-		(pts
-			(xy 129.54 118.11) (xy 129.54 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8502f80-1e3f-49d7-ba6f-2e60378bab22")
-	)
-	(wire
-		(pts
-			(xy 116.84 125.73) (xy 116.84 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8f4735b-6835-4817-b35d-d531210be9cf")
 	)
 	(wire
 		(pts
@@ -1966,6 +1930,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 115.57) (xy 124.46 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce16a715-b013-4529-90e3-c6be418dedc1")
+	)
+	(wire
+		(pts
 			(xy 236.22 151.13) (xy 236.22 152.4)
 		)
 		(stroke
@@ -2026,6 +2000,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 115.57) (xy 114.3 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0ee6419-83ad-43e4-88d9-62bbf84b6fcb")
+	)
+	(wire
+		(pts
 			(xy 227.33 110.49) (xy 227.33 116.84)
 		)
 		(stroke
@@ -2053,16 +2037,6 @@
 			(type default)
 		)
 		(uuid "e29375b4-7a3c-4542-9830-a1302cc91f9f")
-	)
-	(wire
-		(pts
-			(xy 129.54 115.57) (xy 135.89 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5984779-56cb-49d5-81dc-16c4d2d3b87f")
 	)
 	(wire
 		(pts
@@ -2319,73 +2293,6 @@
 			(project "2.4ghz-rf-test-pcb"
 				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
 					(reference "J19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 116.84 127 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b2a1b3e-9708-4c40-80d6-36455948e433")
-		(property "Reference" "#PWR033"
-			(at 116.84 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 116.84 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 116.84 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cc772f8c-a3c9-49ef-95ab-ddac0ca6e377")
-		)
-		(instances
-			(project "2.4ghz-rf-test-pcb"
-				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
-					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -4250,16 +4157,16 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 116.84 121.92 0)
-		(mirror y)
+		(at 118.11 115.57 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "533736ad-c85f-4b2c-b939-17c642602f09")
 		(property "Reference" "C13"
-			(at 112.776 121.666 0)
+			(at 119.38 112.268 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4267,18 +4174,17 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 122.682 122.174 0)
+		(property "Value" "1p"
+			(at 118.618 118.872 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 115.8748 125.73 0)
+			(at 121.92 116.5352 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4287,7 +4193,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 116.84 121.92 0)
+			(at 118.11 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4296,7 +4202,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 116.84 121.92 0)
+			(at 118.11 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4305,7 +4211,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 116.84 121.92 0)
+			(at 118.11 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4314,7 +4220,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
-			(at 116.84 121.92 0)
+			(at 118.11 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4323,7 +4229,7 @@
 			)
 		)
 		(property "Basic" "X"
-			(at 116.84 121.92 0)
+			(at 118.11 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4332,7 +4238,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C76899"
-			(at 116.84 121.92 0)
+			(at 118.11 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4566,36 +4472,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 129.54 121.92 0)
-		(mirror y)
+		(lib_id "Device:L")
+		(at 128.27 115.57 270)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "5b245f51-badd-482a-be60-7e3974470970")
-		(property "Reference" "C14"
-			(at 134.874 121.92 0)
+		(property "Reference" "L6"
+			(at 128.27 116.84 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 136.144 122.174 0)
+		(property "Value" "3n9"
+			(at 128.27 113.665 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 128.5748 125.73 0)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4604,7 +4507,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 121.92 0)
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4612,8 +4515,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 129.54 121.92 0)
+		(property "Description" "Inductor"
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4622,7 +4525,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 129.54 121.92 0)
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4631,7 +4534,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "GJM1555C1H1R2WB01D"
-			(at 129.54 121.92 0)
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4640,7 +4543,7 @@
 			)
 		)
 		(property "Basic" "X"
-			(at 129.54 121.92 0)
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4649,7 +4552,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C76899"
-			(at 129.54 121.92 0)
+			(at 128.27 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4666,7 +4569,7 @@
 		(instances
 			(project "2.4ghz-rf-test-pcb"
 				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
-					(reference "C14")
+					(reference "L6")
 					(unit 1)
 				)
 			)
@@ -7139,32 +7042,32 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 123.19 115.57 90)
+		(lib_id "Device:L")
+		(at 123.19 120.65 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "b611d33e-e8a2-4f4c-8e90-4dbd8479f5d8")
-		(property "Reference" "R3"
-			(at 123.19 119.126 90)
+		(property "Reference" "L5"
+			(at 124.714 120.142 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "0"
-			(at 123.19 121.666 90)
+		(property "Value" "2n7"
+			(at 125.73 122.682 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 123.19 117.348 90)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 123.19 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7173,7 +7076,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 123.19 115.57 0)
+			(at 123.19 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7181,8 +7084,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 123.19 115.57 0)
+		(property "Description" "Inductor"
+			(at 123.19 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7199,7 +7102,7 @@
 		(instances
 			(project "2.4ghz-rf-test-pcb"
 				(path "/f1af2708-32cb-414d-8318-932b0a1126b9"
-					(reference "R3")
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -8260,7 +8163,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 127 0)
+		(at 123.19 127 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8270,7 +8173,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed8def3c-032a-45b3-8952-4c020dd3ec8e")
 		(property "Reference" "#PWR034"
-			(at 129.54 133.35 0)
+			(at 123.19 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8279,7 +8182,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 132.08 0)
+			(at 123.19 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8287,7 +8190,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 127 0)
+			(at 123.19 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8296,7 +8199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 127 0)
+			(at 123.19 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8305,7 +8208,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 127 0)
+			(at 123.19 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
