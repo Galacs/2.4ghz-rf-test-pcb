@@ -24,3 +24,9 @@ PCB made to test pcb impedance matching calculations for 2.4GHz signals on JLCPC
 - 2450AT18D0100E (center)
 
 ## Top view
+
+<img width="993" height="925" alt="image" src="https://github.com/user-attachments/assets/c2fbac77-c19d-4747-abb0-93a6b464f04c" />
+
+## 3D render
+
+<img width="1255" height="873" alt="image" src="https://github.com/user-attachments/assets/13a3fca7-60fb-413b-953a-80518a564bf4" />
