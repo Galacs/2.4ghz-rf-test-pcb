@@ -25,8 +25,10 @@ PCB made to test pcb impedance matching calculations for 2.4GHz signals on JLCPC
 
 ## Top view
 
-<img width="993" height="925" alt="image" src="https://github.com/user-attachments/assets/c2fbac77-c19d-4747-abb0-93a6b464f04c" />
+![Board top preview](docs/preview_top.png)
 
 ## 3D render
 
-<img width="1255" height="873" alt="image" src="https://github.com/user-attachments/assets/13a3fca7-60fb-413b-953a-80518a564bf4" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
