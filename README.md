@@ -1,5 +1,7 @@
 # 2.4GHz rf test board
 
+*2025-08-17 - 2025-08-18*
+
 PCB made to test pcb impedance matching calculations for 2.4GHz signals on JLCPCB's JLC04161H-7628 stackup, matching networks and chip antenna placements
 
 ## Impedance controlled traces
